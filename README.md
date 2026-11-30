@@ -17,7 +17,6 @@ RailsGoat is an intentionally insecure Rails application designed to teach web a
 RailsGoat demonstrates real-world security vulnerabilities from the OWASP Top 10, including SQL injection, cross-site scripting (XSS), authentication issues, insecure direct object references, and more.
 
 For a complete list of vulnerabilities with detailed explanations and tutorials, visit the [RailsGoat Wiki](https://github.com/OWASP/railsgoat/wiki).
-
 ## Quick Start
 
 ### Prerequisites
