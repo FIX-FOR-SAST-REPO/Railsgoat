@@ -18,7 +18,7 @@ RailsGoat demonstrates real-world security vulnerabilities from the OWASP Top 10
 
 For a complete list of vulnerabilities with detailed explanations and tutorials, visit the [RailsGoat Wiki](https://github.com/OWASP/railsgoat/wiki).
 
-## Quick Start
+## Quick Starte
 
 ### Prerequisites
 
